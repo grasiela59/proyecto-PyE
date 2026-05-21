@@ -1,0 +1,47 @@
+provincia,unidad,glaciares_en_app,glaciares_en_apn,porcentaje,tipo_glaciar,superficie_km2
+Jujuy,Km2,1.2,0,12,Manchon Nieve,0.02
+Jujuy,Km2,1.2,0,12,Glaciar Escombros,9.51
+Salta,Km2,3,0,9.67,Glaciar Descubierto,0.25
+Salta,Km2,3,0,9.67,Manchon Nieve,1.27
+Salta,Km2,3,0,9.67,Glaciar Escombros,29.45
+Tucuman,Km2,0.4,6.2,66,Manchon Nieve,0.03
+Tucuman,Km2,0.4,6.2,66,Glaciar Escombros,9.97
+Catamarca,Km2,0,0,0,Glaciar Descubierto,26.259999999999998
+Catamarca,Km2,0,0,0,Manchon Nieve,25.01
+Catamarca,Km2,0,0,0,Glaciar Escombros,13.62
+La Rioja,Km2,9.8,0,19,Glaciar Descubierto,17.630000000000003
+La Rioja,Km2,9.8,0,19,Manchon Nieve,29.79
+La Rioja,Km2,9.8,0,19,Glaciar Escombros,2.08
+San Juan,Km2,55.6,0,9.05,Glaciar Descubierto,197.6
+San Juan,Km2,55.6,0,9.05,Glaciar Cubierto,7.88
+San Juan,Km2,55.6,0,9.05,Manchon Nieve,55
+San Juan,Km2,55.6,0,9.05,Glaciar Cubierto Glaciar Escombros,62
+San Juan,Km2,55.6,0,9.05,Glaciar Escombros,292.47
+Mendoza,Km2,1013.9,0,81,Glaciar Descubierto,527.01
+Mendoza,Km2,1013.9,0,81,Glaciar Cubierto,178.36
+Mendoza,Km2,1013.9,0,81,Manchon Nieve,37.67
+Mendoza,Km2,1013.9,0,81,Glaciar Cubierto Glaciar Escombros,211.56
+Mendoza,Km2,1013.9,0,81,Glaciar Escombros,284.59
+Neuquén,Km2,31.1,11.6,83,Glaciar Descubierto,26.439999999999998
+Neuquén,Km2,31.1,11.6,83,Glaciar Cubierto,5.1
+Neuquén,Km2,31.1,11.6,83,Manchon Nieve,13.26
+Neuquén,Km2,31.1,11.6,83,Glaciar Cubierto Glaciar Escombros,2.06
+Neuquén,Km2,31.1,11.6,83,Glaciar Escombros,4.43
+Rio Negro,Km2,7.5,22.3,90,Glaciar Descubierto,26.19
+Rio Negro,Km2,7.5,22.3,90,Glaciar Cubierto,1.13
+Rio Negro,Km2,7.5,22.3,90,Manchon Nieve,5.27
+Rio Negro,Km2,7.5,22.3,90,Glaciar Escombros,0.35
+Chubut,Km2,55.8,64.7,53,Glaciar Descubierto,178.22
+Chubut,Km2,55.8,64.7,53,Glaciar Cubierto,3.93
+Chubut,Km2,55.8,64.7,53,Manchon Nieve,41.4
+Chubut,Km2,55.8,64.7,53,Glaciar Escombros,0.14
+Santa Cruz,Km2,348.2,3005.5,98,Glaciar Descubierto,3262.34
+Santa Cruz,Km2,348.2,3005.5,98,Glaciar Cubierto,78.72
+Santa Cruz,Km2,348.2,3005.5,98,Manchon Nieve,54.91
+Santa Cruz,Km2,348.2,3005.5,98,Glaciar Cubierto Glaciar Escombros,2.7
+Santa Cruz,Km2,348.2,3005.5,98,Glaciar Escombros,22.07
+Tierra del Fuego-At-IS,Km2,0.8,8.5,43,Glaciar Descubierto,2658.14
+Tierra del Fuego-At-IS,Km2,0.8,8.5,43,Glaciar Cubierto,42.68
+Tierra del Fuego-At-IS,Km2,0.8,8.5,43,Manchon Nieve,28.69
+Tierra del Fuego-At-IS,Km2,0.8,8.5,43,Glaciar Cubierto Glaciar Escombros,0.07
+Tierra del Fuego-At-IS,Km2,0.8,8.5,43,Glaciar Escombros,6.91
